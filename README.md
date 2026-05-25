@@ -42,3 +42,29 @@ honeypotfinal/
 ├── logs/
 ├── screenshots/
 └── README.md
+
+## Screenshots
+
+### Dashboard
+![Dashboard](screenshots/DashBoard1.png)
+
+### Nmap Scan
+![Nmap](screenshots/Nmap.png)
+
+### Snort Alerts
+![Snort](screenshots/Snort.png)
+
+### Wireshark Analysis
+![Wireshark](screenshots/Wireshark.png)
+
+### Fake Internal Backup Repository
+![Backup Repository](screenshots/FakeInternalBackupRepository.png)
+
+### Fake Login Page
+![Login](screenshots/FakeLoginPage.png)
+
+### FTP Interaction
+![FTP](screenshots/FTPCommand.png)
+
+### SSH Connection
+![SSH](screenshots/SSH%20Command.png)
